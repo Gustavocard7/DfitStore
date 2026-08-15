@@ -18,34 +18,37 @@ const WHATSAPP = "https://wa.me/5542998619798";
 const INSTAGRAM = "https://instagram.com/dfitstore_";
 
 const categories = [
-  { name: "Macacões", caption: "Uma peça, presença inteira.", tone: "marsala", image: "/manus-storage/real-look-front_afec7335.jpg" },
-  { name: "Conjuntos", caption: "Coordene seu ritmo.", tone: "sand", image: "/manus-storage/real-look-back_ff931edb.jpg" },
-  { name: "Jaquetas", caption: "Camadas para ir além.", tone: "blush", image: "/manus-storage/real-jacket_a41bb572.jpg" },
-  { name: "Tops", caption: "Suporte que acompanha.", tone: "ink", image: "/manus-storage/look-cinza-vertical_d58003d8.jpg" },
-  { name: "Leggings", caption: "Cós alto, liberdade real.", tone: "wine", image: "/manus-storage/look-cinza-horizontal_a2e1cc22.jpg" },
+  { name: "Macacões", caption: "Blue Horizon + Black Eclipse.", tone: "marsala", image: "/manus-storage/dfit-blue-horizon-clean_d5b689b6.jpg" },
+  { name: "Conjuntos", caption: "Silver Moon, feito para mover.", tone: "sand", image: "/manus-storage/dfit-silver-moon-clean_48738ef2.jpg" },
+  { name: "Jaquetas", caption: "Soft Rosé, leve e funcional.", tone: "blush", image: "/manus-storage/dfit-soft-rose-clean_91a19acf.jpg" },
+  { name: "Tops", caption: "Modelagens que acompanham.", tone: "ink", image: "/manus-storage/look-cinza-horizontal_a2e1cc22.jpg" },
+  { name: "Leggings", caption: "Cós alto, conforto real.", tone: "wine", image: "/manus-storage/real-look-back_ff931edb.jpg" },
 ];
 
 const products = [
-  {
-    name: "Conjunto Marsala",
+  { name: "Macacão Blue Horizon",
+    category: "Macacão · Azul-marinho",
+    price: "Consultar",
+    image: "/manus-storage/dfit-blue-horizon-clean_d5b689b6.jpg",
+    color: "Azul-marinho com recortes claros",
+  },
+  { name: "Conjunto Silver Moon",
     category: "Conjunto · Cós alto",
     price: "Consultar",
-    image: "/manus-storage/real-look-front_afec7335.jpg",
-    color: "Vinho D’Fit",
+    image: "/manus-storage/dfit-silver-moon-clean_48738ef2.jpg",
+    color: "Cinza prateado",
   },
-  {
-    name: "Look Vinho",
-    category: "Look · Movimento",
+  { name: "Macacão Black Eclipse",
+    category: "Macacão · Preto",
     price: "Consultar",
-    image: "/manus-storage/real-look-back_ff931edb.jpg",
-    color: "Marsala profundo",
+    image: "/manus-storage/dfit-black-eclipse-clean_4914d2df.jpg",
+    color: "Preto com detalhe contrastante",
   },
-  {
-    name: "Jaqueta Soft Marsala",
+  { name: "Jaqueta Soft Rosé",
     category: "Jaqueta · Camada leve",
     price: "Consultar",
-    image: "/manus-storage/look-cinza-vertical_d58003d8.jpg",
-    color: "Vinho e rose",
+    image: "/manus-storage/dfit-soft-rose-clean_91a19acf.jpg",
+    color: "Rosé claro",
   },
 ];
 
