@@ -21,8 +21,6 @@ const categories = [
   { name: "Macacões", caption: "Blue Horizon + Black Eclipse.", tone: "marsala", image: "/manus-storage/dfit-blue-horizon-clean_d5b689b6.jpg" },
   { name: "Conjuntos", caption: "Silver Moon, feito para mover.", tone: "sand", image: "/manus-storage/dfit-silver-moon-clean_48738ef2.jpg" },
   { name: "Jaquetas", caption: "Soft Rosé, leve e funcional.", tone: "blush", image: "/manus-storage/dfit-soft-rose-clean_91a19acf.jpg" },
-  { name: "Tops", caption: "Modelagens que acompanham.", tone: "ink", image: "/manus-storage/look-cinza-horizontal_a2e1cc22.jpg" },
-  { name: "Leggings", caption: "Cós alto, conforto real.", tone: "wine", image: "/manus-storage/real-look-back_ff931edb.jpg" },
 ];
 
 const products = [
