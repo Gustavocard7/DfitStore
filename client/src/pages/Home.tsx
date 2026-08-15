@@ -21,8 +21,8 @@ const categories = [
   { name: "Macacões", caption: "Uma peça, presença inteira.", tone: "marsala", image: "/manus-storage/real-look-front_afec7335.jpg" },
   { name: "Conjuntos", caption: "Coordene seu ritmo.", tone: "sand", image: "/manus-storage/real-look-back_ff931edb.jpg" },
   { name: "Jaquetas", caption: "Camadas para ir além.", tone: "blush", image: "/manus-storage/real-jacket_a41bb572.jpg" },
-  { name: "Tops", caption: "Suporte que acompanha.", tone: "ink", image: "/manus-storage/real-look-side_86ad39e7.jpg" },
-  { name: "Leggings", caption: "Cós alto, liberdade real.", tone: "wine", image: "/manus-storage/real-hero-marsala_78e6edd9.jpg" },
+  { name: "Tops", caption: "Suporte que acompanha.", tone: "ink", image: "/manus-storage/look-cinza-vertical_d58003d8.jpg" },
+  { name: "Leggings", caption: "Cós alto, liberdade real.", tone: "wine", image: "/manus-storage/look-cinza-horizontal_a2e1cc22.jpg" },
 ];
 
 const products = [
@@ -44,7 +44,7 @@ const products = [
     name: "Jaqueta Soft Marsala",
     category: "Jaqueta · Camada leve",
     price: "Consultar",
-    image: "/manus-storage/real-look-side_86ad39e7.jpg",
+    image: "/manus-storage/look-cinza-vertical_d58003d8.jpg",
     color: "Vinho e rose",
   },
 ];
@@ -103,7 +103,7 @@ export default function Home() {
           <div className="hero-note"><span className="note-number">01</span><span className="note-line" /><span>Activewear feito para acompanhar<br />a sua vida real.</span></div>
         </div>
         <div className="hero-visual">
-          <div className="hero-image-wrap"><img src="/manus-storage/real-hero-marsala_78e6edd9.jpg" alt="Mulher usando conjunto fitness marsala da D’Fit Store" /></div>
+          <div className="hero-image-wrap"><img src="/manus-storage/look-cinza-horizontal_a2e1cc22.jpg" alt="Mulher usando conjunto fitness cinza claro da D’Fit Store" /></div>
           <div className="hero-stamp"><img src="/manus-storage/dfit-monogram_2cb6bc52.png" alt="" /><span>D’FIT<br />MOTION</span></div>
           <div className="hero-coordinate">PR 25°25’ · BRASIL<br /><span>WOMEN IN MOTION</span></div>
         </div>
