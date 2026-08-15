@@ -52,7 +52,7 @@ const products = [
 function BrandMark({ small = false }: { small?: boolean }) {
   return (
     <div className={`brand-mark ${small ? "brand-mark--small" : ""}`}>
-      <img src="/manus-storage/drive-14_fdaab0b6" alt="D’Fit Store" />
+      <img src="/manus-storage/dfit-logo-transparent_7c3f2ecf.png" alt="D’Fit Store" />
       <span className="sr-only">D’Fit Store</span>
     </div>
   );
@@ -104,7 +104,7 @@ export default function Home() {
         </div>
         <div className="hero-visual">
           <div className="hero-image-wrap"><img src="/manus-storage/look-cinza-horizontal_a2e1cc22.jpg" alt="Mulher usando conjunto fitness cinza claro da D’Fit Store" /></div>
-          <div className="hero-stamp"><img src="/manus-storage/dfit-monogram_2cb6bc52.png" alt="" /><span>D’FIT<br />MOTION</span></div>
+          <div className="hero-stamp"><img src="/manus-storage/dfit-logo-transparent_7c3f2ecf.png" alt="" /><span>D’FIT<br />MOTION</span></div>
           <div className="hero-coordinate">PR 25°25’ · BRASIL<br /><span>WOMEN IN MOTION</span></div>
         </div>
       </section>
@@ -147,7 +147,7 @@ export default function Home() {
       <section id="manifesto" className="manifesto-section">
         <div className="manifesto-aside"><span>02</span><div className="vertical-rule" /><span>ESSÊNCIA</span></div>
         <div className="manifesto-copy"><div className="eyebrow eyebrow--light"><span className="eyebrow-line" /> Sobre a D’Fit</div><h2>Não é sobre<br /><em>parecer forte.</em></h2><p>É sobre se sentir em casa no próprio corpo. A D’Fit nasceu para criar roupas que respeitam o seu movimento, abraçam sua rotina e deixam espaço para você ser exatamente quem é.</p><a className="button button--light" href={INSTAGRAM} target="_blank" rel="noreferrer">Conheça nosso universo <Instagram size={16} /></a></div>
-        <div className="manifesto-mark"><img src="/manus-storage/dfit-monogram_2cb6bc52.png" alt="" /><span>CONFORTO<br />QUE SE MOVE</span></div>
+        <div className="manifesto-mark"><img src="/manus-storage/dfit-logo-transparent_7c3f2ecf.png" alt="" /><span>CONFORTO<br />QUE SE MOVE</span></div>
       </section>
 
       <section className="community-section content-section">
