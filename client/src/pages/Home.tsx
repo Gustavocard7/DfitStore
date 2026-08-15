@@ -51,15 +51,10 @@ const products = [
 
 function BrandMark({ small = false }: { small?: boolean }) {
   return (
-    <a href="#top" aria-label="D'Fit Store — voltar ao início" className="brand-mark">
-      <span className={`brand-seal ${small ? "brand-seal--small" : ""}`}>
-        <span className="brand-leaf">◒</span>
-      </span>
-      <span className="brand-wordmark">
-        <strong>D’Fit</strong>
-        <small>STORE</small>
-      </span>
-    </a>
+    <div className={`brand-mark ${small ? "brand-mark--small" : ""}`}>
+      <img src="/manus-storage/drive-14_fdaab0b6" alt="D’Fit Store" />
+      <span className="sr-only">D’Fit Store</span>
+    </div>
   );
 }
 

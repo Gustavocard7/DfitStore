@@ -47,3 +47,86 @@ button:active, a.button:active { transform: scale(.97); }
 @media (max-width: 900px) { .header-inner { padding: 0 24px; }.main-nav { margin-left: 0; gap: 20px; }.hero-section { grid-template-columns: 1fr 1fr; }.hero-copy { padding-left: 30px; padding-right: 30px; }.hero-copy h1 { font-size: 66px; }.hero-image-wrap { inset-left: 0; left: 0; }.hero-stamp { left: 16px; }.content-section { padding-left: 30px; padding-right: 30px; }.category-grid { grid-template-columns: repeat(3, 1fr); }.category-card:nth-child(4), .category-card:nth-child(5) { min-height: 190px; }.manifesto-section { padding-left: 30px; padding-right: 30px; }.community-section { gap: 35px; }.community-grid { grid-template-columns: repeat(3, 1fr); }.community-tile { min-height: 230px; padding: 18px; font-size: 27px; }.footer-links { gap: 45px; } }
 @media (max-width: 640px) { .top-strip { padding: 9px 15px; text-align: center; font-size: 7px; gap: 7px; }.top-strip span:nth-child(3), .top-strip .top-strip-dot { display: none; }.top-strip a { margin-left: 3px; }.site-header { height: 70px; }.header-inner { height: 70px; justify-content: space-between; }.menu-toggle { display: block; padding: 4px; order: 0; }.brand-mark { order: 1; margin-right: auto; margin-left: 14px; }.brand-seal { width: 35px; height: 35px; }.brand-wordmark strong { font-size: 25px; }.header-whatsapp { order: 2; font-size: 0; border: 0; padding: 0; }.header-whatsapp svg { width: 21px; height: 21px; }.main-nav { display: none; position: absolute; top: 70px; left: 0; right: 0; padding: 26px 24px; background: var(--paper); border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start; gap: 22px; box-shadow: 0 15px 30px rgba(52,23,26,.08); }.main-nav--open { display: flex; }.main-nav a { font-size: 12px; }.hero-section { grid-template-columns: 1fr; min-height: auto; }.hero-copy { padding: 67px 24px 50px; }.hero-copy h1 { font-size: clamp(60px, 17vw, 84px); margin-top: 27px; }.hero-copy p { font-size: 13px; }.hero-actions { align-items: flex-start; flex-direction: column; gap: 20px; }.hero-note { margin-top: 49px; }.hero-visual { min-height: 520px; }.hero-image-wrap { inset: 0; }.hero-coordinate { right: 19px; top: 20px; }.hero-stamp { left: 17px; bottom: 26px; width: 88px; height: 88px; font-size: 7px; }.hero-stamp img { width: 34px; }.content-section { padding: 80px 24px; }.section-heading--split, .section-heading--products { display: block; }.section-heading--split > p { margin-top: 28px; }.section-heading--products .text-link { margin-top: 25px; }.section-heading h2 { font-size: 57px; }.category-grid { grid-template-columns: 1fr 1fr; gap: 7px; }.category-card { min-height: 175px; padding: 15px; }.category-card:nth-child(3) { grid-column: span 2; min-height: 155px; }.category-card h3 { font-size: 28px; }.filter-row { gap: 16px; overflow: auto; }.filter-button { white-space: nowrap; }.product-grid { grid-template-columns: 1fr; gap: 45px; }.product-image-button { aspect-ratio: 4 / 5; }.manifesto-section { display: block; min-height: auto; padding: 78px 24px 85px; }.manifesto-aside { display: none; }.manifesto-copy h2 { font-size: 62px; }.manifesto-copy p { font-size: 13px; }.manifesto-mark { width: 145px; height: 145px; margin: 68px auto 0; }.manifesto-mark img { width: 67px; }.community-section { display: block; padding-bottom: 80px; }.community-title p { max-width: 320px; }.community-grid { margin-top: 45px; grid-template-columns: 1fr 1fr; }.community-tile { min-height: 210px; }.community-tile--outline { display: none; }.closing-cta { display: block; padding: 62px 24px 70px; }.closing-number { margin-bottom: 30px; }.closing-cta h2 { font-size: 61px; }.closing-cta .button { margin-top: 31px; }.site-footer { padding: 54px 24px 23px; }.footer-main { grid-template-columns: 1fr; gap: 35px; }.footer-links { gap: 70px; }.footer-bottom { gap: 10px; flex-wrap: wrap; }.footer-bottom span:nth-child(2) { width: 100%; order: 3; }.whatsapp-float { right: 16px; bottom: 16px; width: 50px; height: 50px; }.whatsapp-float span { display: none; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; }.marquee-track { animation: none; } *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+
+/* Editorial Marsala — refinamento premium da marca oficial D'Fit Store. */
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.4rem;
+  height: 4.4rem;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #fffaf5;
+  border: 1px solid rgba(114, 47, 55, .3);
+  box-shadow: 0 10px 28px rgba(74, 25, 31, .12), inset 0 0 0 4px rgba(183, 110, 121, .08);
+  transition: transform .22s var(--ease-out), box-shadow .22s var(--ease-out);
+}
+.brand-mark:hover {
+  transform: translateY(-2px) rotate(-2deg);
+  box-shadow: 0 14px 34px rgba(74, 25, 31, .18), inset 0 0 0 4px rgba(183, 110, 121, .12);
+}
+.brand-mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: .42rem;
+}
+.brand-mark--small {
+  width: 3.3rem;
+  height: 3.3rem;
+  box-shadow: 0 8px 20px rgba(74, 25, 31, .12), inset 0 0 0 3px rgba(183, 110, 121, .08);
+}
+.site-header .brand-mark,
+.site-footer .brand-mark {
+  flex: 0 0 auto;
+}
+.site-footer .brand-mark {
+  background: #f6ebe4;
+  border-color: rgba(246, 235, 228, .5);
+}
+.site-footer .brand-mark img {
+  filter: saturate(.88);
+}
+
+/* Polimento de acabamento: separadores finos, luz suave e interações de editor de moda. */
+.section-rule,
+.hero-note,
+.section-kicker {
+  letter-spacing: .18em;
+}
+.category-card,
+.product-card,
+.community-card {
+  box-shadow: 0 16px 40px rgba(72, 24, 31, .06);
+}
+.category-card:hover,
+.product-card:hover {
+  box-shadow: 0 24px 52px rgba(72, 24, 31, .16);
+}
+.product-card::after,
+.category-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border: 1px solid rgba(255, 248, 241, .36);
+  opacity: 0;
+  transition: opacity .22s var(--ease-out);
+}
+.product-card:hover::after,
+.category-card:hover::after {
+  opacity: 1;
+}
+
+@media (max-width: 640px) {
+  .brand-mark {
+    width: 3.65rem;
+    height: 3.65rem;
+  }
+  .brand-mark--small {
+    width: 2.8rem;
+    height: 2.8rem;
+  }
+}
