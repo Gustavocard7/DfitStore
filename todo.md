@@ -1,5 +1,6 @@
 # Tarefas
 
-- [ ] Remover o fundo quadrado da logo oficial e preservar apenas o conteúdo da marca em PNG transparente.
-- [ ] Atualizar header, footer e favicon para usar o novo asset transparente.
-- [ ] Validar visualmente em desktop e mobile.
+- [ ] Baixar e validar o arquivo original da logo fornecido no Google Drive.
+- [ ] Preparar o arquivo original em PNG compatível com fundo transparente, se necessário.
+- [ ] Substituir a logo atual no header, footer, selo e favicon.
+- [ ] Validar desktop e mobile e salvar checkpoint.

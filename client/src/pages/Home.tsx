@@ -52,7 +52,7 @@ const products = [
 function BrandMark({ small = false }: { small?: boolean }) {
   return (
     <div className={`brand-mark ${small ? "brand-mark--small" : ""}`}>
-      <img src="/manus-storage/dfit-logo-transparent_7c3f2ecf.png" alt="D’Fit Store" />
+      <img src="/manus-storage/logohorizontal-transparent_d7f34681.png" alt="D’Fit Store" />
       <span className="sr-only">D’Fit Store</span>
     </div>
   );
